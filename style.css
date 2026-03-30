@@ -1,0 +1,86 @@
+body{
+margin:0;
+font-family:Arial;
+background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+}
+
+/* CENTER PAGE */
+.center-page{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+/* HEADER */
+header{
+display:flex;
+justify-content:space-between;
+padding:20px;
+background:#ffffffaa;
+}
+
+/* NAV */
+.nav a{
+margin-left:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+/* HERO */
+.hero{
+display:flex;
+justify-content:center;
+align-items:center;
+height:70vh;
+}
+
+/* BOX */
+.glass-box{
+background:#ffffffcc;
+padding:30px;
+border-radius:12px;
+text-align:center;
+}
+
+/* BUTTON */
+.btn{
+background:#a18cd1;
+padding:10px 20px;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+/* LOGIN + BOOKING BOX */
+.login-box, .booking-box{
+width:300px;
+background:#ffffffcc;
+padding:25px;
+border-radius:12px;
+text-align:center;
+}
+
+/* INPUT */
+input, select, button{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+/* EVENTS */
+.events{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:50px;
+flex-wrap:wrap;
+}
+
+.event-box{
+background:#ffffffcc;
+padding:20px;
+border-radius:10px;
+width:200px;
+text-align:center;
+}
